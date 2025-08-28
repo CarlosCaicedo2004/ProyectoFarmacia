@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Farmacia Saludable | Registro</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background: #f5fdf9; }
+    header { background: #e0f2e9; padding: 1rem 2rem; display: flex; align-items: center; }
+    nav a { margin-right: 1rem; text-decoration: none; color: #2e7d32; font-weight: bold; }
+    .cart { margin-left: auto; color: #2e7d32; }
+    main { padding:2rem; max-width:400px; margin:auto; background:#fff; border:1px solid #c8e6c9; border-radius:4px; }
+    h2 { color:#2e7d32; }
+    input, button { width:100%; padding:0.5rem; margin-top:0.5rem; border:1px solid #c8e6c9; border-radius:4px; }
+    button { background:#81c784; color:#fff; border:none; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html"><strong>Farmacia Saludable</strong></a>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="login.html">Login</a>
+      <a href="inventory.html">Inventario</a>
+      <a href="delivery.html">Entrega</a>
+      <a href="contact.html">Contacto</a>
+    </nav>
+    <div class="cart">Cesta ( <span>0</span> )</div>
+  </header>
+  <main>
+    <h2>Crear Cuenta</h2>
+    <form action="#">
+      <input type="text" placeholder="Nombre completo" required />
+      <input type="email" placeholder="Correo electrónico" required />
+      <input type="password" placeholder="Contraseña" required />
+      <button type="submit">Registrarse</button>
+    </form>
+  </main>
+</body>
+</html>

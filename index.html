@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Farmacia Saludable | Inicio</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background: #f5fdf9; }
+    header { background: #e0f2e9; padding: 1rem 2rem; display: flex; align-items: center; }
+    nav a { margin-right: 1rem; text-decoration: none; color: #2e7d32; font-weight: bold; }
+    .cart { margin-left: auto; color: #2e7d32; }
+    main { padding: 2rem; }
+    h1 { color: #2e7d32; }
+    .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px,1fr)); gap:1rem; }
+    .product { background:#fff; border:1px solid #c8e6c9; padding:1rem; border-radius:4px; }
+    .btn { display:block; margin-top:0.5rem; padding:0.5rem; background:#81c784; color:#fff; text-align:center; text-decoration:none; border-radius:4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html"><strong>Farmacia Saludable</strong></a>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Registro</a>
+      <a href="inventory.html">Inventario</a>
+      <a href="delivery.html">Entrega</a>
+      <a href="contact.html">Contacto</a>
+    </nav>
+    <div class="cart">Cesta ( <span>0</span> )</div>
+  </header>
+  <main>
+    <h1>Bienvenido a Farmacia Saludable</h1>
+    <p>Encuentra tus medicamentos y productos de cuidado personal.</p>
+    <div class="products">
+      <div class="product">
+        <img src="Images/VitaminaC.jpg" alt="Vitamina C por 30 UNIDADES" width="200" 
+    height="150"
+ />
+        <h3>Vitaminas C</h3>
+        <p>$12.000</p>
+        <a href="cart.html" class="btn">Añadir a la cesta</a>
+      </div>
+      <div class="product">
+        <img src="Images/jarabe.jpg" alt="Jarabe x 500ml" width="200" 
+    height="150"
+ />
+        <h3>Jarabe</h3>
+        <p>$8.500</p>
+        <a href="cart.html" class="btn">Añadir a la cesta</a>
+        </div>
+      <div class="product">
+      
+        <img src="images/acetaminofem.jpg" alt="Acetaminofem x 10 Tabletas" width="200" 
+    height="150"
+ />  
+ <h3>Acetaminofen</h3>
+        <p>$8.500</p>
+        <a href="cart.html" class="btn">Añadir a la cesta</a>
+      </div>
+       <div class="product">
+        <img src="images/ADVIL.jpg" alt="Advil x 5 Unidades" width="200" 
+    height="150"
+ />
+        <h3>Advil</h3>
+        <p>$8.500</p>
+        <a href="cart.html" class="btn">Añadir a la cesta</a>
+      </div>
+       <div class="product">
+        <img src="images/Clona.jpg" alt="Clonazepam" width="200" 
+    height="150"
+ />
+        <h3>Clonazepam</h3>
+        <p>$8.500</p>
+        <a href="cart.html" class="btn">Añadir a la cesta</a>
+     
+      </div>
+       <div class="product">
+        <img src="images/ketamina.jpg" alt="Ketamina " width="200" 
+    height="150"
+ />
+        <h3>Ketamina</h3>
+        <p>$8.500</p>
+        <a href="cart.html" class="btn">Añadir a la cesta</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Farmacia Saludable | Inventario</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background: #f5fdf9; }
+    header { background: #e0f2e9; padding: 1rem 2rem; display: flex; align-items: center; }
+    nav a { margin-right: 1rem; text-decoration: none; color: #2e7d32; font-weight: bold; }
+    .cart { margin-left: auto; color: #2e7d32; }
+    main { padding:2rem; }
+    table { width:100%; border-collapse: collapse; background:#fff; }
+    th, td { padding:0.5rem; border:1px solid #c8e6c9; text-align:left; }
+    th { background:#c8e6c9; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html"><strong>Farmacia Saludable</strong></a>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Registro</a>
+      <a href="delivery.html">Entrega</a>
+      <a href="contact.html">Contacto</a>
+    </nav>
+    <div class="cart">Cesta ( <span>0</span> )</div>
+  </header>
+  <main>
+    <h2>Inventario de Productos</h2>
+    <table>
+      <tr><th>ID</th><th>Producto</th><th>Cantidad</th><th>Precio</th></tr>
+      <tr><td>001</td><td>Paracetamol 500 mg</td><td>120</td><td>$5.000</td></tr>
+      <tr><td>002</td><td>Amoxicilina 250 mg</td><td>80</td><td>$10.000</td></tr>
+      <!-- Más filas… -->
+    </table>
+  </main>
+</body>
+</html>

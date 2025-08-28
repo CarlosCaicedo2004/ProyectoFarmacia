@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Farmacia Saludable | Cesta</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background: #f5fdf9; }
+    header { background: #e0f2e9; padding:1rem 2rem; display:flex; align-items:center; }
+    nav a { margin-right:1rem; text-decoration:none; color:#2e7d32; font-weight:bold; }
+    .cart { margin-left:auto; color:#2e7d32; }
+    main { padding:2rem; max-width:600px; margin:auto; background:#fff; border:1px solid #c8e6c9; border-radius:4px; }
+    table { width:100%; border-collapse: collapse; }
+    th, td { padding:0.5rem; border:1px solid #c8e6c9; text-align:left; }
+    th { background:#c8e6c9; }
+    .btn { margin-top:1rem; display:inline-block; padding:0.5rem 1rem; background:#81c784; color:#fff; text-decoration:none; border-radius:4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html"><strong>Farmacia Saludable</strong></a>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Registro</a>
+      <a href="inventory.html">Inventario</a>
+      <a href="delivery.html">Entrega</a>
+      <a href="contact.html">Contacto</a>
+    </nav>
+    <div class="cart">Cesta ( <span>2</span> )</div>
+  </header>
+  <main>
+    <h2>Tu Cesta</h2>
+    <table>
+      <tr><th>Producto</th><th>Cantidad</th><th>Precio Unit.</th><th>Total</th></tr>
+      <tr><td>Vitaminas C</td><td>1</td><td>$12.000</td><td>$12.000</td></tr>
+      <tr><td>Jarabe para la tos</td><td>1</td><td>$8.500</td><td>$8.500</td></tr>
+    </table>
+    <a href="delivery.html" class="btn">Proceder a Entrega</a>
+  </main>
+</body>
+</html>
